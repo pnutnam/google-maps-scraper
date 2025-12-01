@@ -10,6 +10,15 @@ A Node.js scraper using Playwright to extract comprehensive business information
 - **Mentioned Names**: Extracts human first+last names from reviews
 - **Emails**: Visits business websites and extracts emails
 
+## Technologies & APIs Used
+
+This project does **not** use the official Google Maps API. Instead, it uses browser automation to scrape data directly from the web interface.
+
+- **[Playwright](https://playwright.dev/)**: Used for browser automation to navigate Google Maps, scroll through results, and extract data from the DOM.
+- **Node.js**: The runtime environment for the scraper.
+- **csv-writer**: Used to generate the CSV output file.
+- **Google Search**: Used as a fallback to verify if a business has a website when one is not listed on Maps.
+
 ## Screenshots
 
 ![Google Maps Scraper UI](ui_screenshot.png)
